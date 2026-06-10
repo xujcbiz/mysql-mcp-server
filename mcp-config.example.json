@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mysql-readonly": {
+      "command": "node",
+      "args": [
+        "D:/project/my-mcp/dist/index.js"
+      ],
+      "env": {
+        "MYSQL_HOST": "127.0.0.1",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "readonly_user",
+        "MYSQL_PASSWORD": "change-me",
+        "MYSQL_DATABASE": "",
+        "MYSQL_SSL": "false",
+        "MYSQL_MAX_ROWS": "500"
+      }
+    }
+  }
+}
