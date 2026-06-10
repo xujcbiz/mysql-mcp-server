@@ -1,10 +1,10 @@
 {
-  "name": "mysql-readonly-mcp",
+  "name": "@xujcbiz/mysql-mcp-server",
   "version": "1.0.0",
   "description": "A read-only MySQL MCP server over stdio.",
   "type": "module",
   "bin": {
-    "mysql-readonly-mcp": "./dist/index.js"
+    "mysql-mcp-server": "dist/index.js"
   },
   "files": [
     "dist",

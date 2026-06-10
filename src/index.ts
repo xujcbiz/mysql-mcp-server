@@ -10,7 +10,7 @@ const config = loadConfig();
 const db = new MySqlReadonlyClient(config.mysql);
 
 const server = new McpServer({
-  name: "mysql-readonly-mcp",
+  name: "mysql-mcp-server",
   version: "1.0.0"
 });
 

@@ -1,9 +1,10 @@
 {
   "mcpServers": {
-    "mysql-readonly": {
-      "command": "node",
+    "mysql": {
+      "command": "npx",
       "args": [
-        "D:/project/my-mcp/dist/index.js"
+        "-y",
+        "@xujcbiz/mysql-mcp-server"
       ],
       "env": {
         "MYSQL_HOST": "127.0.0.1",
