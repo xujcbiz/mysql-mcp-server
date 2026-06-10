@@ -1,5 +1,5 @@
 {
-  "name": "@xujcbiz/mysql-mcp-server",
+  "name": "@xujc/mysql-mcp-server",
   "version": "1.0.0",
   "description": "A read-only MySQL MCP server over stdio.",
   "type": "module",
